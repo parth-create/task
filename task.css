@@ -1,0 +1,158 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: cursive;
+}
+
+.main-container {
+    height: 100vh;
+    width: 100%;
+}
+
+
+
+.img {
+    width: 400px;
+    height: 400px;
+    position: absolute;
+    top: 0;
+    left: 35%;
+    border-radius: 30px;
+    z-index: 1000;
+    background: transparent;
+    margin-left: 40px;
+}
+
+.data {
+    display: flex;
+    justify-content: space-between;
+    
+    margin: auto;
+    margin-top: 100px;
+    width: 40%;
+    
+}
+
+.data-1 {
+    width: 32%;
+}
+
+.data-2 {
+    margin: 20px 0;
+}
+
+.section1 {
+    padding: 7px 40px;
+    border-radius: 35px;
+    margin: 10px 0;
+    width: 100%;
+    font-size: small;
+    position: relative;
+    text-align: left;
+}
+
+.section1 h2 a {
+    text-decoration: none;
+    color: black;
+}
+
+.section1 h2 {
+    text-align: left;
+}
+
+.section2 {
+    padding: 7px 40px;
+    border-radius: 35px;
+    margin: 10px 0;
+    width: 100%;
+    font-size: small;
+    text-align: right;
+    position: relative;
+}
+
+.section2 h2 {
+    text-align: right;
+}
+
+.section2 h2 a {
+    text-decoration: none;
+    color: black;
+}
+
+#about a {
+        padding: 7px 0;
+    border: 1px solid black;
+    padding-right: 88px;
+    border-radius: 30px;
+    padding-left: 5px;
+    background-color: #f7e27d;
+}
+
+#admission a {
+    padding: 7px 0;
+    border: 1px solid black;
+    padding-right: 88px;
+    border-radius: 30px;
+    padding-left: 5px;
+    background-color: #b9edf5;
+
+}
+#work a {
+        padding: 7px 0;
+    border: 1px solid black;
+    padding-right: 33px;
+    border-radius: 58px;
+    padding-left: 5px;
+    background-color: #f7d4ef;
+}
+#banner a {
+        padding: 7px 0;
+    border: 1px solid black;
+    padding-right: 126px;
+    border-radius: 30px;
+    padding-left: 5px;
+    background-color: #f7e27d;
+}
+#poster a {
+        padding: 7px 0;
+    border: 1px solid black;
+    padding-right: 150px;
+    border-radius: 30px;
+    padding-left: 5px;
+    background-color: #f7d4ef;
+}
+
+#comics a {
+    border: 2px solid black;
+        border: 1px solid black;
+        padding: 5px 0;
+    padding-left: 117px;
+    border-radius: 30px;
+    padding-right: 5px;
+    background-color: #f7d4ef;
+}
+#videos a {
+        border: 1px solid black;
+        padding: 5px 0;
+    padding-left: 150px;
+    border-radius: 30px;
+    padding-right: 5px;
+    background-color: #f7e27d;
+}
+#motion a {
+        border: 1px solid black;
+        padding: 5px 0;
+    padding-left: 117px;
+    border-radius: 30px;
+    padding-right: 5px;
+    background-color: #f7d4ef;
+}
+#digi a {
+        border: 1px solid black;
+        padding: 5px 0;
+    padding-left: 117px;
+    border-radius: 30px;
+    padding-right: 5px;
+    background-color: #f7d4ef;
+}
+

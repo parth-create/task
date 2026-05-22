@@ -1,0 +1,43 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: cursive;
+}
+
+.main-container {
+    width: 100%;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 8%;
+    margin-top: 150px;
+}
+
+.data-1 {
+    border: 1px solid black;
+    margin: 15px 0;
+    padding-right: 150px;
+    padding-top: 5px;
+    padding-bottom: 8px;
+    padding-left: 27px;
+    border-radius: 30px;
+}
+
+.data-2 {
+    border: 1px solid black;
+    margin: 15px 0;
+    padding-right: 30px;
+    padding-top: 5px;
+    padding-bottom: 8px;
+    padding-left: 100px;
+    text-align: right;
+    border-radius: 30px;
+}
+
+.section2 {
+    margin-top: 20px;
+}
+
